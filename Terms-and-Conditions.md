@@ -11,7 +11,7 @@ Service     | The Terminal.ink Application Store, https://ls.terminal.ink/, http
 Terminal    | 7coil
 
 ## TERMS AND CONDITIONS
-Please read these Terms carefully before using the Terminal.ink Bot List ("Service").
+Please read these Terms carefully before using the Terminal.ink Application Store ("Service").
 Your access to and use of the Service is conditioned on your acceptance of and compliance with
 these Terms.
 These Terms apply to all visitors, users and others who access or use the Service.

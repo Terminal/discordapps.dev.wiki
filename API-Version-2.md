@@ -1,6 +1,4 @@
-# API
-
-## Token
+# Token
 
 Tokens are provided on a per-bot basis. View your bot's `bot list` token by finding your bot and clicking the Token button.
 
@@ -9,13 +7,13 @@ Tokens are provided on a per-bot basis. View your bot's `bot list` token by find
 - When a token is required (When _token needed_ is shown), please add your token to your HTTP `Authorization` header.
 	- `Authorization: dd8c7533eabfa62174a549f7b11678962ec00f8727537`
 
-## V2 Methods
+# V2 Methods
 `https://ls.terminal.ink/api/v2/`
 
-### GET `/bots`  
+## GET `/bots`  
 Obtain a JSON encoded array of objects for all bots
 
-### GET `/bots/:id`
+## GET `/bots/:id`
 Obtain JSON encoded information about a specific bot
 
 ```json
@@ -71,7 +69,7 @@ Obtain JSON encoded information about a specific bot
 }
 ```
 
-### POST `/bots/:id` _token needed_
+## POST `/bots/:id` _token needed_
 Update your bot!
 Just send a JSON representation of your bot, in the same schema as above.
 
@@ -88,7 +86,7 @@ All keys within the bot object are optional. Some may not be written.
 }
 ```
 
-#### Change category
+### Change category
 ```json
 {
   "bot": {
@@ -97,7 +95,7 @@ All keys within the bot object are optional. Some may not be written.
 }
 ```
 
-#### Change many things
+### Change many things
 ```json
 {
   "bot": {

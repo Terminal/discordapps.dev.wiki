@@ -1,6 +1,6 @@
-# Terminal.ink Application Store
+# Discord Bots Marketplace
 
-The Terminal.ink Application Store is a list of Discord bots.
+The Discord Bots Marketplace is an open source list of Discord Bots, ran by 7coil on behalf of Terminal.ink
 - [Dependencies](https://github.com/Terminal/ls.terminal.ink/network/dependencies)
 
 ## API

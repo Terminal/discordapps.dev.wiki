@@ -3,6 +3,9 @@
 The Discord Bots Marketplace is an open source list of Discord Bots, ran by 7coil on behalf of Terminal.ink
 - [Dependencies](https://github.com/Terminal/ls.terminal.ink/network/dependencies)
 
+## Start Innovating
+Learn how to create Discord Bots, with step by step, easy to follow tutorials, right from the start of JavaScript to creating basic bots.
+
 ## API
 - [Version 2](API-Version-2)
 - [Version 1](API-Version-1) **Deprecated**

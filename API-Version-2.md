@@ -94,6 +94,32 @@ Obtain JSON encoded information about a specific bot
 }
 ```
 
+### POST `/bots/:id` _token needed_
+Update your bot!
+Just send a JSON representation of your bot, in the same schema as above.
+
+This API does not support changing nested keys. Keys such as `trigger`, `images`, or `contents` can therefore cannot be edited via the API.
+
+All keys within the bot object are optional. Some may not be written.
+
+#### Server count example
+```json
+{
+  "bot": {
+    "count": 156
+  }
+}
+```
+
+#### Change category
+```json
+{
+  "bot": {
+    "category": "fun"
+  }
+}
+```
+
 ### Change many things
 ```json
 {

@@ -3,4 +3,4 @@ Welcome to the Terminal.ink Bot Tutorials.
 We hope you are able to create innovative bots for the future.
 
 ## Contents
-- [Setting up](Tutorials-1)
+- [Introduction](Tutorials-1)

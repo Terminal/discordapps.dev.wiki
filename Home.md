@@ -7,6 +7,8 @@ The Discord Bots Marketplace is an open source list of Discord Bots, ran by 7coi
 ## Start Innovating
 Learn how to create Discord Bots, with step by step, easy to follow tutorials, right from the start of JavaScript to creating basic bots.
 
+- [Start](Tutorials-Home)
+
 ## API
 - [Version 2](API-Version-2)
 - [Version 1](API-Version-1) **Deprecated**

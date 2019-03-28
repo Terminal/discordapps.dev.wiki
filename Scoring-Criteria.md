@@ -1,3 +1,5 @@
+In addition to the following, every bot starts off with a random score between 0 and 1 every 12 hours.
+
 Score    | Criteria                                                                               | Reasoning
 -------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------
 100      | The language the website is in is the same as what the bot page is in                  | Localisation, bot pages are the correct language

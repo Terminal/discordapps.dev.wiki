@@ -1,5 +1,6 @@
 # Discord Apps Marketplace
 ### _https://discordapps.dev/_
+_https://discordbotlist.fr/_
 
 The Discord Apps Marketplace is an open source list of Discord Bots, ran by 7coil on behalf of Terminal.ink
 - [Dependencies](https://github.com/Terminal/ls.terminal.ink/network/dependencies)

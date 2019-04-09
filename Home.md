@@ -14,8 +14,8 @@ Learn how to create Discord Bots, with step by step, easy to follow tutorials, r
 
 ## Share your creation
 Add your application to the Discord Apps Marketplace
-- [Add a bot](https://ls.terminal.ink/bots/add) - [de](https://ls.terminal.ink/de/bots/add) - [da](https://ls.terminal.ink/da/bots/add) - [fr](https://ls.terminal.ink/fr/bots/add) - [pl](https://ls.terminal.ink/pl/bots/add) - [zh-cn](https://ls.terminal.ink/zh-cn/bots/add)
-- [Add a rich presence plugin](https://ls.terminal.ink/rpc/add) - [de](https://ls.terminal.ink/de/rpc/add) - [da](https://ls.terminal.ink/da/rpc/add) - [fr](https://ls.terminal.ink/fr/rpc/add) - [pl](https://ls.terminal.ink/pl/rpc/add) - [zh-cn](https://ls.terminal.ink/zh-cn/rpc/add)
+- [Add a bot](https://ls.terminal.ink/bots/add)
+<!-- - [Add a rich presence plugin](https://ls.terminal.ink/rpc/add) -->
 
 ## API
 - [Version 2](API-Version-2)

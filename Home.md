@@ -15,7 +15,7 @@ Learn how to create Discord Bots, with step by step, easy to follow tutorials, r
 ## Share your creation
 Add your application to the Discord Apps Marketplace
 - [Add a bot](https://ls.terminal.ink/bots/add)
-<!-- - [Add a rich presence plugin](https://ls.terminal.ink/rpc/add) -->
+- [Add a rich presence plugin](https://ls.terminal.ink/rpc/add)
 
 ## API
 - [Version 2](API-Version-2)

@@ -10,12 +10,19 @@ Tokens are provided on a per-bot basis. View your bot's `bot list` token by find
 # V2 Methods
 `https://ls.terminal.ink/api/v2/`
 
+## GET `/apps`
+Obtain a JSON array of all applications
+
 ## GET `/bots`  
-Obtain a JSON encoded array of objects for all bots
+Obtain a JSON array of all bots
+
+## GET `/rpc`
+Obtain a JSON array of all RPC applications
 
 ## GET `/bots/:id`
-Obtain JSON encoded information about a specific bot
+Obtain JSON encoded information about a specific app
 
+### Bot Example
 ```json5
 {
     "ok": true,
@@ -51,8 +58,11 @@ Obtain JSON encoded information about a specific bot
         "created": 1542761901388,
         "edited": 1552957349144,
         "flags": {
-            "adverts": true,
-            "inAppPurchases": true
+            "adverts": false,
+            "inAppPurchases": false,
+            "linux": null,
+            "mac": null,
+            "win": null
         },
         "github": {
             "owner": "terminal",
@@ -90,6 +100,78 @@ Obtain JSON encoded information about a specific bot
             "youtube": "m5qwcYL8a0o" // ID of YouTube video
         },
         "website": "https://discordapps.dev/en-GB/bots/473861594749861909" // Link to the bot's website
+    }
+}
+```
+
+### RPC example
+```json5
+{
+    "ok": true,
+    "data": {
+        "authors": [
+            "190519304972664832"
+        ],
+        "cachedImages": {
+            "avatar": "/img/logo/logo.svg",
+            "cover": null,
+            "preview": [
+                "/appdata/66c1318048ca0d9be6d6b5bc6826b71caa008f58374b30afd00ca6adeb05bcf7.png",
+                "/appdata/d41978d0db1224cd5c08fc74ea4f0abfea05d359de88c20db9f99948068ccd51.png",
+                "/appdata/35d34000c970b4bffa27beb74d1557d613d46b2a377b41583e3a83a3bd68c0f1.png",
+                "/appdata/ffe566d7574d0388f40a6dc5c5ba977a9f6fad50fd294637936b90147e9b7efe.png",
+                "/appdata/ea63bceea9cdc198b0e854e4ee7c1ce8903c0bcd88ba7961940fd37c92c63f6d.png"
+            ]
+        },
+        "category": null,
+        "contents": [
+            {
+                "description": "This application is not affiliated with Microsoft Corporation.",
+                "locale": "en-GB",
+                "name": "RPC for Microsoft Office",
+                "page": "This application is not affiliated with Microsoft Corporation.\r\n\r\nDisplays Discord rich presence information for Microsoft Word, Microsoft PowerPoint and Microsoft Excel, versions 2013, 2016 and 2019 (15, 16, 17) https://office.terminal.ink/"
+            }
+        ],
+        "count": null,
+        "created": 1554774311742,
+        "edited": 1554907020658,
+        "flags": {
+            "adverts": null,
+            "inAppPurchases": null,
+            "linux": false,
+            "mac": false,
+            "win": true
+        },
+        "github": {
+            "owner": "Terminal",
+            "repo": "DiscordForOffice"
+        },
+        "hide": false,
+        "id": "470239659591598091",
+        "images": {
+            "avatar": null,
+            "cover": null,
+            "preview": [
+                "https://cdn.discordapp.com/attachments/353911657665396736/565541818167590913/left.png",
+                "https://cdn.discordapp.com/attachments/353911657665396736/565541818163265556/right.png",
+                "https://cdn.discordapp.com/attachments/353911657665396736/565542349103431691/unknown.png",
+                "https://cdn.discordapp.com/attachments/353911657665396736/565542823374356480/unknown.png",
+                "https://cdn.discordapp.com/attachments/353911657665396736/565542952164786176/unknown.png"
+            ]
+        },
+        "invite": "https://github.com/Terminal/DiscordForOffice/releases",
+        "nsfw": false,
+        "oauth": null,
+        "random": 10.454630550180681,
+        "reviews": [],
+        "state": "approved",
+        "support": "https://discord.gg/8uC6aKZ",
+        "type": "rpc",
+        "videos": {
+            "youku": null,
+            "youtube": null
+        },
+        "website": "https://office.terminal.ink/"
     }
 }
 ```

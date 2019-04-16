@@ -7,7 +7,7 @@ Please read this document very carefully.
 word        | meaning
 ----------- | -------------
 Terms       | The Terms and Conditions
-Service     | The Terminal.ink Application Store, https://ls.terminal.ink/, http://img.ls.terminal.ink/, https://discordapps.dev/ or any other product or service under the Terminal.ink Bot List
+Service     | The Terminal.ink Application Store, https://ls.terminal.ink/, https://discordapps.dev/ or any other product or service under the Terminal.ink Bot List
 Terminal    | 7coil
 
 ## TERMS AND CONDITIONS

@@ -1,3 +1,4 @@
+<br />
 <p align="right">
   Copyright 2017 - 2019, Terminal.ink; Discord is a trademark of Discord Inc.<br />
   <a href="https://github.com/Terminal/discordapps.dev/wiki" target="_blank" rel="noopener noreferrer">Docs</a>

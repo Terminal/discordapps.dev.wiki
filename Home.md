@@ -21,5 +21,5 @@ Add your application to the Discord Apps Marketplace
 - [Version 2](API-Version-2)
 - [Version 1](API-Version-1) **Deprecated**
 
-Do not use the `/reactjs/v1` endpoint.
+Do not use the `/reactjs/:version` endpoints.
 This is not for end user consumption.
